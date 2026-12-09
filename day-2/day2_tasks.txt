@@ -1,0 +1,6 @@
+i have learnt this on
+day 2
+CI/CD-> Continuous Integration/Continuous delivery
+pwd-> present working directory
+rm *-> deletes all the folders
+cd ..-> exits from the current folder
